@@ -1,0 +1,15 @@
+# Versões da execução de referência (nov. 2026), que reproduziu a base publicada no painel.
+# No Google Colab, a seção 1 do notebook instala pdfplumber e pytesseract nestas versões; as demais
+# bibliotecas são as do próprio Colab, e cada execução grava as versões usadas em etl/ambiente.json.
+pdfplumber==0.11.10
+pdfminer.six==20260107
+pytesseract==0.3.13
+Pillow==12.3.0
+pandas==3.0.5
+numpy==2.5.3
+openpyxl==3.1.5
+matplotlib==3.11.2
+pyarrow          # só para exportar Parquet (opcional)
+folium           # só para os mapas da apresentação (opcional)
+# Sistema: Tesseract OCR 5.3.4 com os modelos 'eng' e 'por'
+#   (Ubuntu/Colab: apt-get install tesseract-ocr tesseract-ocr-por)

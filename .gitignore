@@ -1,0 +1,6 @@
+testes/resultados/leituras_por_celula.csv
+testes/resultados/leituras_onde_a_principal_erra.csv
+testes/conferencia/populacao.csv
+testes/conferencia/ocr_ouro_x_gabarito.csv
+__pycache__/
+*.pyc

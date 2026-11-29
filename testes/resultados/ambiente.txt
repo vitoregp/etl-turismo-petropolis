@@ -1,0 +1,8 @@
+data: 2026-11-28 21:35
+python: 3.13.18 (Linux)
+tesseract: tesseract 5.3.4
+pytesseract: 0.3.13
+pdfplumber: 0.11.10
+Pillow: 12.3.0
+pandas: 3.0.5
+configuração principal (OCR_NUM): 150 dpi, ampliação ×2, sem limiar, modelo 'eng'

@@ -1,0 +1,5 @@
+﻿ano;tabela;pagina;rotulo;coluna;gabarito;pipeline;tipo
+2022;Tabela 27;57;jan/22;saldo_servicos;-1.0;;leitura principal
+2022;Tabela 27;57;mai/22;saldo_aloj_alim_rj;2411.0;2414.0;leitura principal
+2022;Tabela 27;57;nov/22;saldo_servicos;35.0;38.0;leitura principal
+2022;Tabela 27;57;ANO 2022;saldo_total_rj;183182.0;183.1382;leitura principal

@@ -1,0 +1,16 @@
+﻿config;descricao;celulas_gabarito;celulas_lidas;acertos;acuracia_pct;ic95_inf;ic95_sup
+principal;150 dpi, ampliação ×2, sem limiar, modelo 'eng';658;658;611;92.86;90.63;94.59
+alt01;150 dpi, ampliação ×1, sem limiar, modelo 'eng';658;658;566;86.02;83.16;88.46
+alt02;150 dpi, ampliação ×3, sem limiar, modelo 'eng';658;658;588;89.36;86.77;91.49
+alt03;150 dpi, ampliação ×4, limiar 170, modelo 'eng';658;658;599;91.03;88.61;92.98
+alt04;150 dpi, ampliação ×4, sem limiar, modelo 'eng';658;658;583;88.6;85.95;90.81
+alt05;150 dpi, ampliação ×2, limiar 170, modelo 'eng';658;658;605;91.95;89.61;93.79
+alt06;150 dpi, ampliação ×5, sem limiar, modelo 'eng';658;658;575;87.39;84.63;89.71
+alt07;150 dpi, ampliação ×6, sem limiar, modelo 'eng';658;658;561;85.26;82.34;87.76
+alt08;200 dpi, ampliação ×1, sem limiar, modelo 'eng';658;658;576;87.54;84.79;89.85
+alt09;150 dpi, ampliação ×1, sem limiar, modelo 'por';658;658;490;74.47;71.0;77.65
+alt10;150 dpi, ampliação ×2, sem limiar, modelo 'por';658;658;575;87.39;84.63;89.71
+alt11;150 dpi, ampliação ×4, sem limiar, modelo 'por';658;658;546;82.98;79.92;85.66
+alt12;150 dpi, ampliação ×6, sem limiar, modelo 'por';658;658;527;80.09;76.87;82.96
+alt13;200 dpi, ampliação ×4, limiar 180, modelo 'por';658;658;444;67.48;63.81;70.95
+qualquer uma;pelo menos uma das configurações acerta;658;658;658;100.0;99.42;100.0

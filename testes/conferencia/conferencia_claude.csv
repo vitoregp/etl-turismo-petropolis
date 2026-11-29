@@ -1,0 +1,431 @@
+﻿id;valor_no_pdf;confere;observacao;conferido_por
+33;190.0;sim;;Claude (IA): leitura da imagem da página
+34;216.0;sim;;Claude (IA): leitura da imagem da página
+35;257.0;sim;;Claude (IA): leitura da imagem da página
+36;288.0;sim;;Claude (IA): leitura da imagem da página
+37;380.0;sim;;Claude (IA): leitura da imagem da página
+38;0.0;sim;;Claude (IA): leitura da imagem da página
+39;13542.0;sim;;Claude (IA): leitura da imagem da página
+40;23408.0;sim;;Claude (IA): leitura da imagem da página
+41;16280.0;sim;linha PARNASO - Geral;Claude (IA): leitura da imagem da página
+42;589.0;sim;;Claude (IA): leitura da imagem da página
+43;619.0;sim;;Claude (IA): leitura da imagem da página
+44;491.0;sim;;Claude (IA): leitura da imagem da página
+45;1010.0;sim;;Claude (IA): leitura da imagem da página
+46;2346.0;sim;;Claude (IA): leitura da imagem da página
+47;347.0;sim;;Claude (IA): leitura da imagem da página
+48;68.78;sim;;Claude (IA): leitura da imagem da página
+49;17.41;sim;;Claude (IA): leitura da imagem da página
+50;988.0;sim;;Claude (IA): leitura da imagem da página
+51;4.26;sim;;Claude (IA): leitura da imagem da página
+52;9.0;sim;;Claude (IA): leitura da imagem da página
+53;0.04;sim;;Claude (IA): leitura da imagem da página
+54;169.0;sim;;Claude (IA): leitura da imagem da página
+55;0.02;sim;;Claude (IA): leitura da imagem da página
+56;0.02;sim;;Claude (IA): leitura da imagem da página
+57;2.33;sim;;Claude (IA): leitura da imagem da página
+58;132.0;sim;;Claude (IA): leitura da imagem da página
+59;14.0;sim;;Claude (IA): leitura da imagem da página
+60;0.05;sim;;Claude (IA): leitura da imagem da página
+61;3.0;sim;;Claude (IA): leitura da imagem da página
+62;78.0;sim;;Claude (IA): leitura da imagem da página
+63;1.0;sim;;Claude (IA): leitura da imagem da página
+64;147.0;sim;;Claude (IA): leitura da imagem da página
+65;637.0;sim;tabela da direita (2016);Claude (IA): leitura da imagem da página
+66;1.46;sim;tabela da direita (2016);Claude (IA): leitura da imagem da página
+67;48174.0;sim;;Claude (IA): leitura da imagem da página
+68;10695.0;sim;;Claude (IA): leitura da imagem da página
+69;42.58;sim;;Claude (IA): leitura da imagem da página
+70;12.0;sim;;Claude (IA): leitura da imagem da página
+71;28.0;sim;;Claude (IA): leitura da imagem da página
+72;4.08;sim;;Claude (IA): leitura da imagem da página
+73;7.02;sim;;Claude (IA): leitura da imagem da página
+74;40.0;sim;;Claude (IA): leitura da imagem da página
+75;28.0;sim;;Claude (IA): leitura da imagem da página
+76;47.78;sim;;Claude (IA): leitura da imagem da página
+77;936.0;sim;;Claude (IA): leitura da imagem da página
+78;55.87;sim;;Claude (IA): leitura da imagem da página
+79;63.49;sim;;Claude (IA): leitura da imagem da página
+80;56.76;sim;;Claude (IA): leitura da imagem da página
+81;54.05;sim;;Claude (IA): leitura da imagem da página
+82;203.0;sim;;Claude (IA): leitura da imagem da página
+83;198.0;sim;;Claude (IA): leitura da imagem da página
+84;187.0;sim;;Claude (IA): leitura da imagem da página
+85;196.0;sim;;Claude (IA): leitura da imagem da página
+86;172.0;sim;;Claude (IA): leitura da imagem da página
+87;6098.0;sim;;Claude (IA): leitura da imagem da página
+88;13020.0;sim;;Claude (IA): leitura da imagem da página
+89;26536.0;sim;;Claude (IA): leitura da imagem da página
+90;8182.0;sim;linha PARNASO - Geral;Claude (IA): leitura da imagem da página
+91;317.0;sim;;Claude (IA): leitura da imagem da página
+92;362.0;sim;;Claude (IA): leitura da imagem da página
+93;370.0;sim;;Claude (IA): leitura da imagem da página
+94;1694.0;sim;;Claude (IA): leitura da imagem da página
+95;2870.0;sim;;Claude (IA): leitura da imagem da página
+96;362.0;sim;;Claude (IA): leitura da imagem da página
+97;62.97;sim;;Claude (IA): leitura da imagem da página
+98;3258.0;sim;;Claude (IA): leitura da imagem da página
+99;35439.0;sim;;Claude (IA): leitura da imagem da página
+100;0.15;sim;;Claude (IA): leitura da imagem da página
+101;283.0;sim;;Claude (IA): leitura da imagem da página
+102;1.23;sim;;Claude (IA): leitura da imagem da página
+103;0.28;sim;;Claude (IA): leitura da imagem da página
+104;440.0;sim;;Claude (IA): leitura da imagem da página
+105;23516.0;sim;;Claude (IA): leitura da imagem da página
+106;695.0;sim;;Claude (IA): leitura da imagem da página
+107;1.87;sim;;Claude (IA): leitura da imagem da página
+108;53.0;sim;;Claude (IA): leitura da imagem da página
+109;5.25;sim;;Claude (IA): leitura da imagem da página
+110;8.0;sim;;Claude (IA): leitura da imagem da página
+111;0.37;sim;;Claude (IA): leitura da imagem da página
+112;0.16;sim;;Claude (IA): leitura da imagem da página
+113;0.25;sim;;Claude (IA): leitura da imagem da página
+114;0.12;sim;impresso como Iran;Claude (IA): leitura da imagem da página
+115;2.91;sim;;Claude (IA): leitura da imagem da página
+116;0.03;sim;;Claude (IA): leitura da imagem da página
+117;2.78;sim;;Claude (IA): leitura da imagem da página
+118;1477.0;sim;;Claude (IA): leitura da imagem da página
+119;511.0;sim;;Claude (IA): leitura da imagem da página
+120;58.65;sim;;Claude (IA): leitura da imagem da página
+121;65.95;sim;;Claude (IA): leitura da imagem da página
+122;54.29;sim;;Claude (IA): leitura da imagem da página
+123;55.68;sim;;Claude (IA): leitura da imagem da página
+124;16.0;sim;;Claude (IA): leitura da imagem da página
+125;9.0;sim;;Claude (IA): leitura da imagem da página
+126;4.0;sim;;Claude (IA): leitura da imagem da página
+127;703.0;sim;;Claude (IA): leitura da imagem da página
+128;8.0;sim;;Claude (IA): leitura da imagem da página
+129;40.0;sim;;Claude (IA): leitura da imagem da página
+130;27.0;sim;;Claude (IA): leitura da imagem da página
+131;43.0;sim;;Claude (IA): leitura da imagem da página
+132;1044.0;sim;;Claude (IA): leitura da imagem da página
+133;160.0;sim;;Claude (IA): leitura da imagem da página
+134;184.0;sim;;Claude (IA): leitura da imagem da página
+135;342.0;sim;;Claude (IA): leitura da imagem da página
+136;236.0;sim;;Claude (IA): leitura da imagem da página
+137;189.0;sim;;Claude (IA): leitura da imagem da página
+138;194.0;sim;;Claude (IA): leitura da imagem da página
+139;7525.0;sim;;Claude (IA): leitura da imagem da página
+140;5999.0;sim;conferido com ampliação;Claude (IA): leitura da imagem da página
+141;14328.0;sim;;Claude (IA): leitura da imagem da página
+142;30441.0;sim;;Claude (IA): leitura da imagem da página
+143;3667.0;sim;;Claude (IA): leitura da imagem da página
+144;417.0;sim;;Claude (IA): leitura da imagem da página
+145;3417.0;sim;;Claude (IA): leitura da imagem da página
+146;6489.0;sim;;Claude (IA): leitura da imagem da página
+147;1127.0;sim;;Claude (IA): leitura da imagem da página
+148;2944.0;sim;;Claude (IA): leitura da imagem da página
+149;224.0;sim;;Claude (IA): leitura da imagem da página
+150;12912.0;sim;;Claude (IA): leitura da imagem da página
+151;61810.0;sim;;Claude (IA): leitura da imagem da página
+152;0.18;sim;;Claude (IA): leitura da imagem da página
+153;0.57;sim;;Claude (IA): leitura da imagem da página
+154;333.0;sim;;Claude (IA): leitura da imagem da página
+155;403.0;sim;;Claude (IA): leitura da imagem da página
+156;0.16;sim;;Claude (IA): leitura da imagem da página
+157;49136.0;sim;;Claude (IA): leitura da imagem da página
+158;5.82;sim;;Claude (IA): leitura da imagem da página
+159;639.0;sim;;Claude (IA): leitura da imagem da página
+160;6.0;sim;;Claude (IA): leitura da imagem da página
+161;2.17;sim;;Claude (IA): leitura da imagem da página
+162;0.03;sim;;Claude (IA): leitura da imagem da página
+163;0.12;sim;;Claude (IA): leitura da imagem da página
+164;34.0;sim;;Claude (IA): leitura da imagem da página
+165;3.83;sim;;Claude (IA): leitura da imagem da página
+166;116.0;sim;;Claude (IA): leitura da imagem da página
+167;0.12;sim;impresso Rep. Tcheca;Claude (IA): leitura da imagem da página
+168;0.03;sim;;Claude (IA): leitura da imagem da página
+169;0.15;sim;;Claude (IA): leitura da imagem da página
+170;998.0;sim;;Claude (IA): leitura da imagem da página
+171;418.0;sim;;Claude (IA): leitura da imagem da página
+172;48.66;sim;;Claude (IA): leitura da imagem da página
+173;62.43;sim;;Claude (IA): leitura da imagem da página
+174;50.14;sim;;Claude (IA): leitura da imagem da página
+175;62.13;sim;;Claude (IA): leitura da imagem da página
+176;19.0;sim;;Claude (IA): leitura da imagem da página
+177;9.0;sim;;Claude (IA): leitura da imagem da página
+178;4.0;sim;;Claude (IA): leitura da imagem da página
+179;559.0;sim;;Claude (IA): leitura da imagem da página
+180;8.0;sim;;Claude (IA): leitura da imagem da página
+181;40.0;sim;;Claude (IA): leitura da imagem da página
+182;31.0;sim;;Claude (IA): leitura da imagem da página
+183;42.0;sim;;Claude (IA): leitura da imagem da página
+184;1046.0;sim;;Claude (IA): leitura da imagem da página
+185;195.0;sim;;Claude (IA): leitura da imagem da página
+186;220.0;sim;;Claude (IA): leitura da imagem da página
+187;598.0;sim;;Claude (IA): leitura da imagem da página
+188;273.0;sim;;Claude (IA): leitura da imagem da página
+189;231.0;sim;;Claude (IA): leitura da imagem da página
+190;305.0;sim;;Claude (IA): leitura da imagem da página
+191;8060.0;sim;;Claude (IA): leitura da imagem da página
+192;4813.0;sim;;Claude (IA): leitura da imagem da página
+193;15087.0;sim;;Claude (IA): leitura da imagem da página
+194;36345.0;sim;;Claude (IA): leitura da imagem da página
+195;2538.0;sim;;Claude (IA): leitura da imagem da página
+196;771.0;sim;;Claude (IA): leitura da imagem da página
+197;3675.0;sim;;Claude (IA): leitura da imagem da página
+198;2441.0;sim;;Claude (IA): leitura da imagem da página
+199;1269.0;sim;;Claude (IA): leitura da imagem da página
+200;1748.0;sim;;Claude (IA): leitura da imagem da página
+201;559.0;sim;;Claude (IA): leitura da imagem da página
+202;17709.0;sim;;Claude (IA): leitura da imagem da página
+203;48783.0;sim;;Claude (IA): leitura da imagem da página
+204;0.53;sim;;Claude (IA): leitura da imagem da página
+205;149.0;sim;;Claude (IA): leitura da imagem da página
+206;454.0;sim;;Claude (IA): leitura da imagem da página
+207;0.18;sim;;Claude (IA): leitura da imagem da página
+208;0.09;sim;;Claude (IA): leitura da imagem da página
+209;39124.0;sim;;Claude (IA): leitura da imagem da página
+210;510.0;sim;;Claude (IA): leitura da imagem da página
+211;0.5;sim;;Claude (IA): leitura da imagem da página
+212;7.0;sim;;Claude (IA): leitura da imagem da página
+213;2.44;sim;;Claude (IA): leitura da imagem da página
+214;2.28;sim;;Claude (IA): leitura da imagem da página
+215;0.27;sim;;Claude (IA): leitura da imagem da página
+216;53.0;sim;;Claude (IA): leitura da imagem da página
+217;0.19;sim;;Claude (IA): leitura da imagem da página
+218;5.26;sim;;Claude (IA): leitura da imagem da página
+219;2.86;sim;;Claude (IA): leitura da imagem da página
+220;8.0;sim;;Claude (IA): leitura da imagem da página
+221;0.15;sim;;Claude (IA): leitura da imagem da página
+222;933.0;sim;;Claude (IA): leitura da imagem da página
+223;409.0;sim;;Claude (IA): leitura da imagem da página
+224;46.79;sim;;Claude (IA): leitura da imagem da página
+225;67.15;sim;;Claude (IA): leitura da imagem da página
+226;62.49;sim;;Claude (IA): leitura da imagem da página
+227;68.06;sim;;Claude (IA): leitura da imagem da página
+228;18.0;sim;;Claude (IA): leitura da imagem da página
+229;9.0;sim;;Claude (IA): leitura da imagem da página
+230;4.0;sim;;Claude (IA): leitura da imagem da página
+231;570.0;sim;;Claude (IA): leitura da imagem da página
+232;6.0;sim;;Claude (IA): leitura da imagem da página
+233;3.0;sim;;Claude (IA): leitura da imagem da página
+234;1.0;sim;;Claude (IA): leitura da imagem da página
+235;8.0;sim;;Claude (IA): leitura da imagem da página
+236;42.0;sim;;Claude (IA): leitura da imagem da página
+237;4.0;sim;;Claude (IA): leitura da imagem da página
+273;200.0;sim;;Claude (IA): leitura da imagem da página
+274;1172.0;sim;;Claude (IA): leitura da imagem da página
+275;190.0;sim;;Claude (IA): leitura da imagem da página
+276;293.0;sim;;Claude (IA): leitura da imagem da página
+277;251.0;sim;;Claude (IA): leitura da imagem da página
+278;1640.0;sim;;Claude (IA): leitura da imagem da página
+279;6389.0;sim;;Claude (IA): leitura da imagem da página
+280;255.0;sim;;Claude (IA): leitura da imagem da página
+281;18618.0;sim;;Claude (IA): leitura da imagem da página
+282;70.0;sim;;Claude (IA): leitura da imagem da página
+283;2779.0;sim;;Claude (IA): leitura da imagem da página
+284;2892.0;sim;;Claude (IA): leitura da imagem da página
+285;8863.0;sim;;Claude (IA): leitura da imagem da página
+286;9904.0;sim;;Claude (IA): leitura da imagem da página
+287;7404.0;sim;linha PARNASO - Geral;Claude (IA): leitura da imagem da página
+288;228.0;sim;;Claude (IA): leitura da imagem da página
+289;271.0;sim;;Claude (IA): leitura da imagem da página
+290;32.0;sim;;Claude (IA): leitura da imagem da página
+291;12.45;sim;;Claude (IA): leitura da imagem da página
+292;9147.0;sim;;Claude (IA): leitura da imagem da página
+293;0.93;sim;;Claude (IA): leitura da imagem da página
+294;84.0;sim;;Claude (IA): leitura da imagem da página
+295;120.0;sim;;Claude (IA): leitura da imagem da página
+296;11.0;sim;;Claude (IA): leitura da imagem da página
+297;0.83;sim;;Claude (IA): leitura da imagem da página
+298;10.26;sim;;Claude (IA): leitura da imagem da página
+299;5.98;sim;;Claude (IA): leitura da imagem da página
+300;8.0;sim;;Claude (IA): leitura da imagem da página
+301;2.0;sim;;Claude (IA): leitura da imagem da página
+302;50.5;sim;;Claude (IA): leitura da imagem da página
+303;50.51;sim;;Claude (IA): leitura da imagem da página
+304;45.64;sim;;Claude (IA): leitura da imagem da página
+305;68.87;sim;;Claude (IA): leitura da imagem da página
+306;3.0;sim;;Claude (IA): leitura da imagem da página
+307;1.0;sim;;Claude (IA): leitura da imagem da página
+308;7.0;sim;;Claude (IA): leitura da imagem da página
+309;50.0;sim;;Claude (IA): leitura da imagem da página
+310;3.0;sim;;Claude (IA): leitura da imagem da página
+311;16.0;sim;;Claude (IA): leitura da imagem da página
+312;7.0;sim;;Claude (IA): leitura da imagem da página
+313;3.0;sim;;Claude (IA): leitura da imagem da página
+314;598.0;sim;;Claude (IA): leitura da imagem da página
+315;5.0;sim;;Claude (IA): leitura da imagem da página
+316;8.0;sim;;Claude (IA): leitura da imagem da página
+317;30.0;sim;;Claude (IA): leitura da imagem da página
+318;40.0;sim;;Claude (IA): leitura da imagem da página
+319;136.0;sim;;Claude (IA): leitura da imagem da página
+320;12078.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+321;66600.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+322;235.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+323;27.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+324;689.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+325;706.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+326;749.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+327;788.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+328;325.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+329;80.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+330;628.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+331;362.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+332;2644.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+333;133.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+334;2513.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+335;3792.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+336;5835.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+337;4926.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+338;5550.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+339;224.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+340;130.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+341;134.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+342;10137.0;sim;;Claude (IA): leitura da imagem da página
+343;0.48;sim;;Claude (IA): leitura da imagem da página
+344;122.0;sim;;Claude (IA): leitura da imagem da página
+345;0.18;sim;;Claude (IA): leitura da imagem da página
+346;0.31;sim;;Claude (IA): leitura da imagem da página
+347;0.79;sim;;Claude (IA): leitura da imagem da página
+348;7236.0;sim;;Claude (IA): leitura da imagem da página
+349;0.2;sim;;Claude (IA): leitura da imagem da página
+350;5.93;sim;;Claude (IA): leitura da imagem da página
+351;1.84;sim;;Claude (IA): leitura da imagem da página
+352;9.0;sim;;Claude (IA): leitura da imagem da página
+353;1.0;sim;;Claude (IA): leitura da imagem da página
+354;3.07;sim;;Claude (IA): leitura da imagem da página
+355;3.27;sim;;Claude (IA): leitura da imagem da página
+356;61.84;sim;;Claude (IA): leitura da imagem da página
+357;62.89;sim;;Claude (IA): leitura da imagem da página
+358;39.61;sim;;Claude (IA): leitura da imagem da página
+359;78.56;sim;;Claude (IA): leitura da imagem da página
+360;0.0;sim;;Claude (IA): leitura da imagem da página
+361;6643.0;sim;;Claude (IA): leitura da imagem da página
+362;3.0;sim;;Claude (IA): leitura da imagem da página
+363;1.0;sim;;Claude (IA): leitura da imagem da página
+364;6.0;sim;;Claude (IA): leitura da imagem da página
+365;50.0;sim;;Claude (IA): leitura da imagem da página
+366;3.0;sim;;Claude (IA): leitura da imagem da página
+367;16.0;sim;;Claude (IA): leitura da imagem da página
+368;8.0;sim;;Claude (IA): leitura da imagem da página
+369;3.0;sim;;Claude (IA): leitura da imagem da página
+370;627.0;sim;;Claude (IA): leitura da imagem da página
+371;5.0;sim;;Claude (IA): leitura da imagem da página
+372;34.0;sim;;Claude (IA): leitura da imagem da página
+373;18.0;sim;;Claude (IA): leitura da imagem da página
+374;34.0;sim;;Claude (IA): leitura da imagem da página
+375;133.0;sim;;Claude (IA): leitura da imagem da página
+376;500.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+377;535.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+378;2474.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+379;939.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+380;3884.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+381;767.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+382;284.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+383;7234.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+384;14030.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+385;165.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+386;3925.0;sim;;Claude (IA): leitura da imagem da página
+387;1833.0;sim;;Claude (IA): leitura da imagem da página
+388;0.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+389;208.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+390;232.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+391;231.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+392;2790.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+393;9047.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+394;12789.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+395;7130.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+396;12659.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+397;9097.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+398;1779.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+399;942.0;sim;forma OCR: comparado com o gabarito transcrito da imagem;Claude (IA): gabarito do OCR
+400;25893.0;sim;;Claude (IA): leitura da imagem da página
+401;0.84;sim;;Claude (IA): leitura da imagem da página
+402;281.0;sim;;Claude (IA): leitura da imagem da página
+403;52.0;sim;;Claude (IA): leitura da imagem da página
+404;0.91;sim;;Claude (IA): leitura da imagem da página
+405;226.0;sim;;Claude (IA): leitura da imagem da página
+406;182.0;sim;;Claude (IA): leitura da imagem da página
+407;1.9;sim;;Claude (IA): leitura da imagem da página
+408;5.33;sim;;Claude (IA): leitura da imagem da página
+409;1.0;sim;;Claude (IA): leitura da imagem da página
+410;2.0;sim;;Claude (IA): leitura da imagem da página
+411;2.19;sim;;Claude (IA): leitura da imagem da página
+412;0.19;sim;;Claude (IA): leitura da imagem da página
+413;1.9;sim;;Claude (IA): leitura da imagem da página
+414;0.29;sim;;Claude (IA): leitura da imagem da página
+415;0.38;sim;;Claude (IA): leitura da imagem da página
+416;151.0;sim;;Claude (IA): leitura da imagem da página
+417;217.0;sim;;Claude (IA): leitura da imagem da página
+418;527.0;sim;;Claude (IA): leitura da imagem da página
+419;56.62;sim;;Claude (IA): leitura da imagem da página
+420;51.04;sim;;Claude (IA): leitura da imagem da página
+421;58.91;sim;;Claude (IA): leitura da imagem da página
+422;76.44;sim;;Claude (IA): leitura da imagem da página
+423;17.0;sim;;Claude (IA): leitura da imagem da página
+424;7.0;sim;;Claude (IA): leitura da imagem da página
+425;3.0;sim;;Claude (IA): leitura da imagem da página
+426;606.0;sim;;Claude (IA): leitura da imagem da página
+427;5.0;sim;;Claude (IA): leitura da imagem da página
+428;3.0;sim;;Claude (IA): leitura da imagem da página
+429;1.0;sim;;Claude (IA): leitura da imagem da página
+430;6.0;sim;;Claude (IA): leitura da imagem da página
+431;49.0;sim;;Claude (IA): leitura da imagem da página
+432;3.0;sim;;Claude (IA): leitura da imagem da página
+433;467.0;sim;;Claude (IA): leitura da imagem da página
+434;71.14;sim;;Claude (IA): leitura da imagem da página
+435;44.0;sim;;Claude (IA): leitura da imagem da página
+436;33.0;sim;;Claude (IA): leitura da imagem da página
+437;36.0;sim;;Claude (IA): leitura da imagem da página
+438;106.0;sim;;Claude (IA): leitura da imagem da página
+439;421.0;sim;;Claude (IA): leitura da imagem da página
+440;771.0;sim;;Claude (IA): leitura da imagem da página
+441;1343.0;sim;;Claude (IA): leitura da imagem da página
+442;735.0;sim;;Claude (IA): leitura da imagem da página
+443;4252.0;sim;;Claude (IA): leitura da imagem da página
+444;0.0;sim;;Claude (IA): leitura da imagem da página
+445;956.0;sim;;Claude (IA): leitura da imagem da página
+446;178.0;sim;;Claude (IA): leitura da imagem da página
+447;12144.0;sim;;Claude (IA): leitura da imagem da página
+448;5671.0;sim;;Claude (IA): leitura da imagem da página
+449;12542.0;sim;;Claude (IA): leitura da imagem da página
+450;5721.0;sim;;Claude (IA): leitura da imagem da página
+451;4754.0;sim;;Claude (IA): leitura da imagem da página
+452;16556.0;sim;;Claude (IA): leitura da imagem da página
+453;15293.0;sim;;Claude (IA): leitura da imagem da página
+454;15039.0;sim;;Claude (IA): leitura da imagem da página
+455;7699.0;sim;;Claude (IA): leitura da imagem da página
+456;24936.0;sim;;Claude (IA): leitura da imagem da página
+457;2290.0;sim;;Claude (IA): leitura da imagem da página
+458;992.0;sim;;Claude (IA): leitura da imagem da página
+459;194.0;sim;;Claude (IA): leitura da imagem da página
+460;837.0;sim;;Claude (IA): leitura da imagem da página
+461;65.0;sim;;Claude (IA): leitura da imagem da página
+462;195.0;sim;;Claude (IA): leitura da imagem da página
+463;407.0;sim;;Claude (IA): leitura da imagem da página
+464;61188.0;sim;;Claude (IA): leitura da imagem da página
+465;335.0;sim;;Claude (IA): leitura da imagem da página
+466;0.32;sim;;Claude (IA): leitura da imagem da página
+467;2.0;sim;;Claude (IA): leitura da imagem da página
+468;0.07;sim;;Claude (IA): leitura da imagem da página
+469;10.0;sim;;Claude (IA): leitura da imagem da página
+470;37.0;sim;;Claude (IA): leitura da imagem da página
+471;2.0;sim;;Claude (IA): leitura da imagem da página
+472;3.19;sim;;Claude (IA): leitura da imagem da página
+473;0.18;sim;;Claude (IA): leitura da imagem da página
+474;5.0;sim;;Claude (IA): leitura da imagem da página
+475;3.26;sim;;Claude (IA): leitura da imagem da página
+476;0.04;sim;;Claude (IA): leitura da imagem da página
+477;12.0;sim;;Claude (IA): leitura da imagem da página
+478;54.86;sim;;Claude (IA): leitura da imagem da página
+479;52.52;sim;;Claude (IA): leitura da imagem da página
+480;49.03;sim;;Claude (IA): leitura da imagem da página
+481;72.63;sim;;Claude (IA): leitura da imagem da página
+482;15.0;sim;;Claude (IA): leitura da imagem da página
+483;7.0;sim;;Claude (IA): leitura da imagem da página
+484;3.0;sim;;Claude (IA): leitura da imagem da página
+485;607.0;sim;;Claude (IA): leitura da imagem da página
+486;5.0;sim;;Claude (IA): leitura da imagem da página
+487;3.0;sim;;Claude (IA): leitura da imagem da página
+488;1.0;sim;;Claude (IA): leitura da imagem da página
+489;5.0;sim;;Claude (IA): leitura da imagem da página
+490;50.0;sim;;Claude (IA): leitura da imagem da página
+491;3.0;sim;;Claude (IA): leitura da imagem da página
+492;104.0;sim;;Claude (IA): leitura da imagem da página
+493;10020.0;sim;;Claude (IA): leitura da imagem da página
+494;50.0;sim;;Claude (IA): leitura da imagem da página
+495;58.0;sim;;Claude (IA): leitura da imagem da página
+496;39.0;sim;;Claude (IA): leitura da imagem da página
+497;117.0;sim;;Claude (IA): leitura da imagem da página

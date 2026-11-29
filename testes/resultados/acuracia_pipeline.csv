@@ -1,0 +1,8 @@
+﻿ano;tabela;pagina;dataset;celulas;corretas;erradas;celulas_de_linhas_ausentes;acuracia_pct;ic95_inf;ic95_sup
+2022;Quadro 1;4;indicadores_mensal_ocr;266;266;0;0;100.0;98.58;100.0
+2022;Tabela 27;57;caged_emprego_mensal_ocr;98;94;4;0;95.92;89.97;98.4
+2023;T1;2;atrativos_visitacao_mensal_ocr_largo;154;154;0;0;100.0;97.57;100.0
+2023;T2;3;entretenimento_mensal_ocr_largo;28;28;0;0;100.0;87.94;100.0
+2023;T3;5;atrativos_naturais_mensal_ocr_largo;84;84;0;0;100.0;95.63;100.0
+2023;T4;7;cits_mensal_ocr_largo;28;28;0;0;100.0;87.94;100.0
+;todas;;;658;654;4;0;99.39;98.45;99.76
