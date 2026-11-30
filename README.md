@@ -70,6 +70,10 @@ página (`testes/conferencia/conferencia_claude.csv`) ou, para os valores lidos 
 está em `testes/conferencia/conferencia_autor.csv`. Resultado (`testes/conferencia/resultado_conferencia.csv`): nenhuma
 divergência nos 507 valores, taxa de erro de 0% (IC 95% de Wilson: 0–0,75%), abaixo do limite de 1% da hipótese do trabalho.
 
+Além da amostra, o autor conferiu no PDF as 43 células trocadas pela reconciliação do OCR (`qualidade/ocr_ajustes.csv`),
+19 delas na base do painel: todas conferem (`testes/conferencia/conferencia_ocr_ajustes_autor.csv`). Duas anotações da
+primeira leitura tinham erro de digitação e foram corrigidas na segunda; a coluna `primeira_leitura` registra os dois casos.
+
 ```bash
 # teste das configurações de OCR (≈ 15 min no Colab) e do valor final do pipeline
 python testes/teste_config_ocr.py --pdfs /content/drive/MyDrive/UCP_turismo/pdfs \
