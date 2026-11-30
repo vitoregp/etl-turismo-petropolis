@@ -1,4 +1,7 @@
 # Versões da execução de referência (nov. 2026), que reproduziu a base publicada no painel.
+# A execução no Google Colab em ambiente novo (30 nov. 2026) também gerou os 12 CSVs idênticos aos publicados, com:
+#   Python 3.13.18, Tesseract 5.3.4, pdfplumber 0.11.10, pdfminer.six 20260107, pytesseract 0.3.13, Pillow 13.0.0,
+#   pandas 2.2.3, numpy 2.4.6, openpyxl 3.1.5, pyarrow 23.0.1, matplotlib 3.10.0 e folium 0.20.0.
 # No Google Colab, a seção 1 do notebook instala pdfplumber e pytesseract nestas versões; as demais
 # bibliotecas são as do próprio Colab, e cada execução grava as versões usadas em etl/ambiente.json.
 pdfplumber==0.11.10
