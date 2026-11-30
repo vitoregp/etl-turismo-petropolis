@@ -1,0 +1,13 @@
+﻿ano;populacao;amostra;divergencias;conferido_por;taxa_erro_pct;ic95_wilson_pct
+2015;282;32;0;Vitor (autor);;
+2016;445;49;0;Claude (IA);;
+2017;457;51;0;Claude (IA);;
+2018;477;52;0;Claude (IA);;
+2019;482;53;0;Claude (IA);;
+2020;307;35;0;Vitor (autor);;
+2021;436;47;0;Claude (IA);;
+2022;508;56;0;Claude (IA);;
+2023;571;63;0;Claude (IA);;
+2024;543;59;0;Claude (IA);;
+2025;74;10;0;Vitor (autor);;
+total;4582;507;0;;0.00;0.00–0.75

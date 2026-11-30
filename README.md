@@ -65,8 +65,10 @@ A acurácia do OCR é medida em `testes/` contra um gabarito transcrito à mão 
 A conferência da base (camada ouro) contra os PDFs usa uma amostra aleatória estratificada (ano × tabela × forma de
 leitura, 10% de cada estrato arredondado para cima): 507 de 4.582 valores, sorteados por
 `testes/amostra_conferencia.py` com semente fixa (`testes/conferencia/`). A conferência foi dividida: o autor
-confere os valores de 2015, 2020 e 2025; os demais foram conferidos com apoio de IA (Claude), pela imagem de cada
-página (`testes/conferencia/conferencia_claude.csv`).
+conferiu os valores de 2015, 2020 e 2025; os demais foram conferidos com apoio de IA (Claude), pela imagem de cada
+página (`testes/conferencia/conferencia_claude.csv`) ou, para os valores lidos por OCR, pelo gabarito; a parte do autor
+está em `testes/conferencia/conferencia_autor.csv`. Resultado (`testes/conferencia/resultado_conferencia.csv`): nenhuma
+divergência nos 507 valores, taxa de erro de 0% (IC 95% de Wilson: 0–0,75%), abaixo do limite de 1% da hipótese do trabalho.
 
 ```bash
 # teste das configurações de OCR (≈ 15 min no Colab) e do valor final do pipeline
