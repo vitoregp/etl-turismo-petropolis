@@ -14,16 +14,16 @@ Petrópolis (UCP), 2026. Autor: Vitor Emanoel Gonçalves Pereira.
 |---|---|
 | `ETL_Turismo_Petropolis.ipynb` | Notebook do Google Colab com o processo completo (é a versão que roda). |
 | `etl/` | Os mesmos módulos que o notebook grava em `/content/etl/`, em arquivos `.py` para leitura e testes. |
-| `pdfs/fontes.csv` | Os 11 relatórios de entrada: nome do arquivo, páginas, tamanho e hash SHA-256. |
-| `testes/` | Teste das configurações de OCR, gabarito, sorteio da amostra de conferência e resultados. |
+| `pdfs/fontes.csv` | Os 11 relatórios de entrada: nome do arquivo, páginas, tamanho, hash SHA-256 e link direto do PDF no site da prefeitura. |
+| `testes/` | Teste das configurações de OCR, gabarito, sorteio da amostra de conferência, reaplicação das regras de qualidade à base publicada e resultados. |
 | `.gitignore` | Arquivos grandes regeneráveis pelos scripts de testes/ (leituras por célula, população da amostra, comparação OCR × gabarito). |
 | `ferramentas/sincronizar_notebook.py` | Copia os módulos de `etl/` para as células `%%writefile` do notebook. |
 | `requirements.txt` | Bibliotecas e versões usadas na execução de referência. |
 
 ## Como executar
 
-1. Baixe os relatórios no site do Observatório (<https://www.petropolis.rj.gov.br/turispetro/observatorio>) e
-   salve-os no Google Drive em `MyDrive/UCP_turismo/pdfs/` com o nome
+1. Baixe os relatórios no site do Observatório (<https://www.petropolis.rj.gov.br/turispetro/observatorio>; o link
+   direto de cada PDF está em `pdfs/fontes.csv`) e salve-os no Google Drive em `MyDrive/UCP_turismo/pdfs/` com o nome
    `Desempenho_do_Turismo_de_Petropolis_<ano>.pdf`. Confira o hash de cada arquivo com `pdfs/fontes.csv`
    (o pipeline também registra o SHA-256 de cada PDF em `etl/manifesto.json`).
 2. Abra `ETL_Turismo_Petropolis.ipynb` no Google Colab e execute *Ambiente de execução → Executar tudo*.
@@ -74,6 +74,9 @@ python testes/teste_config_ocr.py --pdfs /content/drive/MyDrive/UCP_turismo/pdfs
        --datasets /content/drive/MyDrive/UCP_turismo/datasets --codigo /content/etl
 # sorteio da amostra de conferência
 python testes/amostra_conferencia.py --analitico /content/drive/MyDrive/UCP_turismo/datasets/analitico
+# regras de qualidade reaplicadas à base publicada no painel (resultado em testes/resultados/regras_base_publicada.csv)
+python testes/regras_base_publicada.py --codigo /content/etl \
+       --dados https://raw.githubusercontent.com/vitoregp/painel-turismo-petropolis/main/data
 ```
 
 ## Licenças

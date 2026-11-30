@@ -1,0 +1,33 @@
+﻿etapa;regra;tolerancia;resultado;detalhe
+ouro;todas as tabelas analíticas foram geradas;;ok;
+ouro;atrativos_mensal: sem duplicatas em (ano, mes_num, atrativo);;ok;
+ouro;atrativos_anual: sem duplicatas em (ano, atrativo);;ok;
+ouro;ocupacao_mensal: sem duplicatas em (ano, mes_num);;ok;
+ouro;capacidade_tipo: sem duplicatas em (ano, tipo);;ok;
+ouro;capacidade_regiao: sem duplicatas em (ano, regiao);;ok;
+ouro;cits_origem_anual: sem duplicatas em (ano);;ok;
+ouro;procedencia_estados: sem duplicatas em (ano, uf);;ok;
+ouro;procedencia_paises: sem duplicatas em (ano, pais);;ok;
+ouro;disque_turismo_mensal: sem duplicatas em (ano, mes_num, canal);;ok;
+ouro;disque_turismo_anual: sem duplicatas em (ano, canal);;ok;
+ouro;estrada_real_mensal: sem duplicatas em (ano, mes_num, indicador);;ok;
+ouro;turismo_pedagogico: sem duplicatas em (ano, atrativo);;ok;
+ouro;atrativos_mensal.visitantes dentro de ≥ 0;;ok;
+ouro;atrativos_anual.visitantes dentro de ≥ 0;;ok;
+ouro;ocupacao_mensal.taxa_media_pct dentro de [0, 100];;ok;
+ouro;ocupacao_mensal.distrito_1_pct dentro de [0, 100];;ok;
+ouro;ocupacao_mensal.distritos_2a5_pct dentro de [0, 100];;ok;
+ouro;procedencia_estados.pct dentro de [0, 100];;ok;
+ouro;procedencia_paises.pct dentro de [0, 100];;ok;
+ouro;cits_origem_anual.total dentro de ≥ 0;;ok;
+ouro;capacidade_tipo.leitos dentro de ≥ 0;;ok;
+ouro;disque_turismo_mensal.atendimentos dentro de ≥ 0;;ok;
+ouro;turismo_pedagogico.pct_escolar dentro de [0, 100];;ok;
+ouro;CITs: nacionais + internacionais = total impresso;0;ok;
+ouro;Estados: percentuais somam ~100% por ano;±1 p.p. (arredondamento);ok;
+ouro;Atrativos: soma dos 12 meses ≈ total publicado;±1%;ok;
+ouro;Atrativos: casos em que a soma dos 12 meses difere do total publicado;0 (lista as diferenças dentro de ±1%);informativo;nenhum caso
+ouro;PARNASO: total das 3 sedes = soma das sedes (mês a mês);0;ok;
+ouro;Visitação do atrativo × visitação total no turismo pedagógico (42 pares ano-atrativo);0 (as diferenças estão impressas nos relatórios e são mantidas);informativo;"Palácio Rio Negro 2017: 57342 × 56660; Museu Casa de Santos Dumont 2021: 87414 × 76324; Igreja de Confissão Luterana 2021: 414 × 383; Igreja de Confissão Luterana 2022: 260 × 253; Museu Casa de Santos Dumont 2023: 86722 × 84479; Museu Casa do Colono 2024: 15094 × 15064; Museu Casa do Colono 2025: 16294 × 16234"
+ouro;Ocupação: 12 meses em todos os anos;0;ok;
+ouro;Atrativos-âncora: meses com dado por ano (anos com série mensal);12 meses;informativo;"Casa Stefan Zweig 2020: 4 meses; Casa Stefan Zweig 2021: 7 meses; Casa Stefan Zweig 2022: 10 meses; Centro Cultural Estação Nogueira 2020: 3 meses; Centro Cultural Estação Nogueira 2021: 11 meses; Centro de Experiência Cervejeira Bohemia 2020: 3 meses; Museu Casa de Santos Dumont 2020: 6 meses; Museu Casa de Santos Dumont 2021: 11 meses; Museu Casa de Santos Dumont 2023: 8 meses; Museu Casa do Colono 2020: 6 meses; Museu Casa do Colono 2021: 11 meses; Museu Imperial 2020: 3 meses; Museu Imperial 2021: 11 meses"
