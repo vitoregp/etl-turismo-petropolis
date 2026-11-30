@@ -166,7 +166,10 @@ if partes:
     if 'mes_num' not in dt or dt['mes_num'].isna().any():
         dt['mes_num'] = dt['mes'].map({m: i + 1 for i, m in enumerate(MESES)})
     dt = dt.drop_duplicates(['ano', 'mes', 'canal'])
-    grava(dt[['ano', 'mes', 'mes_num', 'canal', 'valor', 'fonte_relatorio', 'fonte_pagina', 'fonte_tabela']].sort_values(['canal', 'ano', 'mes_num']), 'disque_turismo_mensal')
+    for c in ('ocr_confere', 'ocr_ajustado', 'valor_lido_ocr'):   # 2022 vem de OCR (Quadro 1 do relatório)
+        if c not in dt: dt[c] = None
+    grava(dt[['ano', 'mes', 'mes_num', 'canal', 'valor', 'ocr_confere', 'ocr_ajustado', 'valor_lido_ocr',
+              'fonte_relatorio', 'fonte_pagina', 'fonte_tabela']].sort_values(['canal', 'ano', 'mes_num']), 'disque_turismo_mensal')
 er = ler('estrada_real_mensal')
 if not er.empty:
     grava(er[['ano', 'mes', 'mes_num', 'indicador', 'quantidade', 'fonte_relatorio', 'fonte_pagina', 'fonte_tabela']], 'estrada_real_mensal')

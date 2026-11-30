@@ -14,7 +14,8 @@ Principais tratamentos:
   - define a visitação anual de cada atrativo: total publicado em texto, depois total lido
     por OCR e, por último, a soma dos meses;
   - marca os valores lidos por OCR que não conferem com o total (ocr_confere) e os que foram
-    trocados pela reconciliação do OCR (ocr_ajustado, com a leitura original em valor_lido_ocr);
+    trocados pela reconciliação do OCR (ocr_ajustado, com a leitura original em valor_lido_ocr), na
+    visitação dos atrativos e no Disque Turismo;
   - inclui séries que só existem nas pastas anuais (2015-2016 e relatórios só com totais anuais).
 """
 from __future__ import annotations
@@ -349,11 +350,26 @@ def preparar_disque(ent: Path, saida: Path) -> None:
     d["canal"] = d["canal"].map({"0800": "Telefone (0800)", "WhatsApp": "WhatsApp"})
     d["mes_num"] = d["mes_num"].astype(int)
     d = d.rename(columns={"valor": "atendimentos"})
+    # 2022 vem de OCR: mesma marcação da visitação (ocr_confere, ocr_ajustado e leitura original em valor_lido_ocr)
+    simnao = {True: "sim", False: "não", "True": "sim", "False": "não"}
+    for c in ("ocr_confere", "ocr_ajustado", "valor_lido_ocr"):
+        if c not in d:
+            d[c] = None
+    eh_ocr = d["ocr_confere"].notna()
+    d["ocr_confere"] = d["ocr_confere"].map(simnao).fillna("não se aplica")
+    d["ocr_ajustado"] = d["ocr_ajustado"].map(simnao).where(eh_ocr).fillna("não se aplica")
+    d["valor_lido_ocr"] = pd.to_numeric(d["valor_lido_ocr"], errors="coerce").where(d["ocr_ajustado"] == "sim").round().astype("Int64")
+    d = d[["ano", "mes", "mes_num", "canal", "atendimentos", "ocr_confere", "ocr_ajustado", "valor_lido_ocr",
+           "fonte_relatorio", "fonte_pagina", "fonte_tabela"]]
     salvar(d.sort_values(["ano", "canal", "mes_num"]), saida, "disque_turismo_mensal.csv")
 
     a = (d.groupby(["ano", "canal"], as_index=False)
          .agg(atendimentos=("atendimentos", "sum"), fonte_relatorio=("fonte_relatorio", "first"),
-              fonte_pagina=("fonte_pagina", juntar), fonte_tabela=("fonte_tabela", juntar)))
+              fonte_pagina=("fonte_pagina", juntar), fonte_tabela=("fonte_tabela", juntar),
+              meses_ocr=("ocr_ajustado", lambda s: int((s != "não se aplica").sum())),
+              meses_ocr_ajustados=("ocr_ajustado", lambda s: int((s == "sim").sum()))))
+    a["ocr_ajustado"] = ["sim" if j else ("não" if n else "não se aplica")
+                         for j, n in zip(a["meses_ocr_ajustados"], a["meses_ocr"])]
     a["origem_valor"] = "soma dos meses"
     extra = []
     fonte = lambda r: dict(fonte_relatorio=r["fonte_relatorio"], fonte_pagina=r["fonte_pagina"], fonte_tabela=r["fonte_tabela"])
@@ -374,9 +390,10 @@ def preparar_disque(ent: Path, saida: Path) -> None:
             elif "disque" in k and "whats" in k:
                 extra.append(dict(ano=ano_f, canal="WhatsApp", atendimentos=r["total_anual"], origem_valor="total publicado", **fonte(r)))
     a = pd.concat([pd.DataFrame(extra), a], ignore_index=True).sort_values(["ano", "canal"])
+    a["ocr_ajustado"] = a["ocr_ajustado"].fillna("não se aplica")
     a["atendimentos"] = a["atendimentos"].round().astype("Int64")
     a["fonte_relatorio"] = a["fonte_relatorio"].astype("Int64")
-    a = a[["ano", "canal", "atendimentos", "origem_valor", "fonte_relatorio", "fonte_pagina", "fonte_tabela"]]
+    a = a[["ano", "canal", "atendimentos", "origem_valor", "ocr_ajustado", "fonte_relatorio", "fonte_pagina", "fonte_tabela"]]
     salvar(a, saida, "disque_turismo_anual.csv")
 
 
